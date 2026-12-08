@@ -7,7 +7,7 @@ export const profile = {
   name: "Tareq Monour",
   role: "AI Researcher × Data & Systems Engineer",
   brandLine: "Research · AI · Systems",
-  url: "https://tareqmonour.com",
+  url: "https://tareq-monour.vercel.app/",
   portrait: { src: "/images/tareq-monour.png", width: 1071, height: 1402 },
   tagline:
     "Building intelligent systems at the intersection of Agentic AI, Computational Biology, Bioinformatics, and real-world data systems.",

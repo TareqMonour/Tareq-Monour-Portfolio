@@ -6,8 +6,8 @@ import { PointerFollower } from "@/components/PointerFollower";
 import { profile } from "@/data/portfolio";
 import "./globals.css";
 
-const title = `${profile.name} — AI Researcher & Data Systems Engineer`;
-const description = "Tareq Monour’s research and engineering portfolio, covering agentic AI, bioinformatics, computational biology, medical AI, and intelligent data systems.";
+const title = `${profile.name} | ${profile.role}`;
+const description = "Tareq Monour researches agentic AI and computational biology and builds data systems. His work spans bioinformatics, spatial transcriptomics, and medical AI.";
 const socialImage = { url: profile.portrait.src, width: profile.portrait.width, height: profile.portrait.height, alt: `Portrait of ${profile.name}` };
 
 export const metadata: Metadata = {
@@ -39,12 +39,23 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
   const person = {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": new URL("#person", profile.url).href,
     name: profile.name,
     url: profile.url,
     jobTitle: profile.role,
     image: new URL(profile.portrait.src, profile.url).href,
+    email: profile.emails.personal.address,
     sameAs: [profile.github, profile.linkedin, profile.orcid],
-    knowsAbout: ["Agentic AI", "Computational Biology", "Bioinformatics", "Medical AI", "Data Systems"],
+    knowsAbout: [
+      "Agentic AI",
+      "Bioinformatics",
+      "Computational Biology",
+      "Spatial Transcriptomics",
+      "Medical AI",
+      "Explainable AI",
+      "Cybersecurity",
+      "Data Systems",
+    ],
   };
 
   return (
