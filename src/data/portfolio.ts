@@ -173,7 +173,7 @@ export const research: ResearchWork[] = [
   },
   {
     id: "scrna-ragent",
-    title: "scRNA-RAGent: Retrieval-Augmented Multi-Agent Web Server for Interpretable scRNA-seq Analysis",
+    title: "scRNA-RAGent: A Multi-Agent Intelligence Framework for Knowledge-Grounded Interpretable Single-Cell RNAseq Analysis.",
     shortTitle: "scRNA-RAGent",
     description:
       "A retrieval-augmented multi-agent web server that combines LLM reasoning, explainability, and interactive analysis for single-cell RNA-seq workflows.",
